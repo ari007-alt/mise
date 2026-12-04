@@ -74,10 +74,14 @@ export default function App() {
             <div className="chips"><button onClick={() => notify('Rescatando pollo')}>🍗 Pollo</button><button onClick={() => notify('Rescatando espinaca')}>🥬 Espinaca</button></div>
           </div>
           <h2>Recetas para ti</h2>
-          {[['Tallarín verde con pollo','30 min','92%'],['Pollo saltado casero','25 min','88%'],['Omelette de espinaca','15 min','84%']].map(([name,time,match]) => <button className="recipe" key={name} onClick={() => notify(`${name}: receta abierta`)}>
+          {[
+            ['Tallarín verde con pollo','30 min','92%'],
+            ['Pollo saltado casero','25 min','88%'],
+            ['Omelette de espinaca','15 min','84%'],
+          ].map(([name, time, match]) => <button className="recipe" key={name} onClick={() => notify(`${name}: receta abierta`)}>
             <div className="recipe-art">🍲</div><div><small>{match} coincidencia</small><strong>{name}</strong><span>{time} · Media</span></div><ChevronRight/>
           </button>)}
-        </section>
+        </section>}
 
         {tab === 'shopping' && <section><div className="hello"><h1>Lista de compras</h1><p>4 pendientes · S/ 31.80</p></div>
           <div className="shopping-card">
